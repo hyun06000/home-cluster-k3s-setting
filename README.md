@@ -32,7 +32,9 @@ sudo systemctl status k3s-agent
 
 ## GPU 학습 실험 · MNIST
 
-[PyTorch 학습 코드](tutorial/multi-node-gpu/train_script.py)는 손글씨 숫자 이미지를 10개 클래스로 분류합니다. Horovod의 전체 프로세스 수와 각 프로세스의 순위를 기준으로 데이터를 나누고, `DistributedOptimizer`로 기울기를 동기화합니다.
+[앞선 MPI 실습](https://github.com/hyun06000/multi-node-MPI)에서는 프로세스가 어느 노드에서 실행되는지 확인했습니다. 여기서는 전체 작업에서의 번호(`hvd.rank()`)로 데이터를 나누고, 노드 안에서의 번호(`hvd.local_rank()`)로 GPU를 선택합니다.
+
+[PyTorch 학습 코드](tutorial/multi-node-gpu/train_script.py)는 손글씨 숫자 이미지를 10개 클래스로 분류합니다. `DistributedOptimizer`로 기울기를 동기화합니다.
 
 [Kubernetes Job](tutorial/multi-node-gpu/training-job.yml)은 파드 두 개를 병렬로 실행하도록 설정하고 각 파드에 GPU 한 개를 요청합니다. 이 설정만으로 두 파드가 하나의 분산 학습에 참여하거나 서로 다른 노드에 배치되지는 않습니다.
 
