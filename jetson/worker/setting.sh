@@ -11,4 +11,4 @@ read -p "master node toekn : " YOUR_NODE_TOKEN
 curl -sfL https://get.k3s.io | K3S_URL=https://${YOUR_SERVER_NODE_IP}:6443 K3S_TOKEN=${YOUR_NODE_TOKEN} sh -
 
 # check status
-sudo systemctl status k3s
+sudo systemctl status k3s-agent

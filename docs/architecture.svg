@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="386" viewBox="0 0 920 386" role="img" aria-labelledby="title">
+<title id="title">K3s 홈 클러스터의 서버와 두 워커 유형</title>
+<style>text{font-family:Arial,sans-serif;fill:#e1eaf2;font-weight:600}.label{font: bold 13px monospace;letter-spacing:1.6px;fill:#9cb5c9}.sub{font:16px Arial,sans-serif;fill:#afc3d4}</style>
+<rect width="920" height="386" rx="14" fill="#132030"/>
+<path d="M565 103 H461 Q445 103 445 119 V267 Q445 283 461 283 H565 M445 193 H358" fill="none" stroke="#86b5d4" stroke-width="2"/>
+<path d="M346 193 l13 -7 v14Z" fill="#86b5d4"/>
+<circle cx="445" cy="193" r="5" fill="#99c6df"/>
+<text x="445" y="69" text-anchor="middle" class="label">HTTPS</text>
+<text x="445" y="90" text-anchor="middle" style="font: bold 17px monospace">:6443</text>
+<text x="445" y="330" text-anchor="middle" class="sub">Node token</text>
+<rect x="30" y="108" width="316" height="170" rx="12" fill="#1d3044" stroke="#405970"/>
+<g transform="translate(52 165)"><rect width="76" height="56" rx="6" fill="#33746f" stroke="#8baeb7"/>
+<circle cx="5" cy="5" r="2" fill="#172839"/>
+<circle cx="5" cy="51" r="2" fill="#172839"/>
+<circle cx="70" cy="5" r="2" fill="#172839"/>
+<circle cx="70" cy="51" r="2" fill="#172839"/>
+<rect x="12" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="16" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="20" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="24" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="28" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="32" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="36" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="40" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="44" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="48" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="52" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="56" y="4" width="2" height="5" fill="#e7cc92"/>
+<path fill="#afbfcb" d="M61 12h17v13H61z M61 29h17v15H61z M9 48h12v10H9z M28 48h9v10h-9z"/>
+<path fill="#172535" d="M18 16h23v23H18z M45 26h11v13H45z M6 17h8v13H6z"/><rect x="21" y="19" width="17" height="17" fill="#a3b7c6"/>
+</g>
+<text x="150" y="163" class="label">K3S SERVER</text><text x="150" y="199" font-size="24">Raspberry Pi</text><text x="150" y="228" class="sub">Control plane</text>
+<rect x="565" y="30" width="325" height="146" rx="12" fill="#1d3044" stroke="#405970"/>
+<g transform="translate(587 75)"><rect width="76" height="56" rx="6" fill="#33746f" stroke="#8baeb7"/>
+<circle cx="5" cy="5" r="2" fill="#172839"/>
+<circle cx="5" cy="51" r="2" fill="#172839"/>
+<circle cx="70" cy="5" r="2" fill="#172839"/>
+<circle cx="70" cy="51" r="2" fill="#172839"/>
+<rect x="12" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="16" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="20" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="24" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="28" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="32" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="36" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="40" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="44" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="48" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="52" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="56" y="4" width="2" height="5" fill="#e7cc92"/>
+<path fill="#afbfcb" d="M61 12h17v13H61z M61 29h17v15H61z M9 48h12v10H9z M28 48h9v10h-9z"/>
+<path fill="#172535" d="M18 16h23v23H18z M45 26h11v13H45z M6 17h8v13H6z"/><rect x="21" y="19" width="17" height="17" fill="#a3b7c6"/>
+</g>
+<text x="685" y="73" class="label">K3S AGENT</text><text x="685" y="109" font-size="24">Raspberry Pi</text><text x="685" y="138" class="sub">CPU worker</text>
+<rect x="565" y="210" width="325" height="146" rx="12" fill="#1d3044" stroke="#405970"/>
+<g transform="translate(587 255)"><rect width="76" height="56" rx="6" fill="#466071" stroke="#8baeb7"/>
+<circle cx="5" cy="5" r="2" fill="#172839"/>
+<circle cx="5" cy="51" r="2" fill="#172839"/>
+<circle cx="70" cy="5" r="2" fill="#172839"/>
+<circle cx="70" cy="51" r="2" fill="#172839"/>
+<rect x="12" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="16" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="20" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="24" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="28" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="32" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="36" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="40" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="44" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="48" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="52" y="4" width="2" height="5" fill="#e7cc92"/>
+<rect x="56" y="4" width="2" height="5" fill="#e7cc92"/>
+<path fill="#afbfcb" d="M61 12h17v13H61z M61 29h17v15H61z M9 48h12v10H9z M28 48h9v10h-9z"/>
+<rect x="7" y="12" width="48" height="32" rx="2" fill="#0f1925"/>
+<rect x="10" y="14" width="2" height="28" fill="#738593"/>
+<rect x="15" y="14" width="2" height="28" fill="#738593"/>
+<rect x="20" y="14" width="2" height="28" fill="#738593"/>
+<rect x="25" y="14" width="2" height="28" fill="#738593"/>
+<rect x="30" y="14" width="2" height="28" fill="#738593"/>
+<rect x="35" y="14" width="2" height="28" fill="#738593"/>
+<rect x="40" y="14" width="2" height="28" fill="#738593"/>
+<rect x="45" y="14" width="2" height="28" fill="#738593"/>
+<rect x="50" y="14" width="2" height="28" fill="#738593"/>
+</g>
+<text x="685" y="253" class="label">K3S AGENT</text><text x="685" y="289" font-size="24">NVIDIA Jetson</text><text x="685" y="318" class="sub">GPU worker</text>
+</svg>
